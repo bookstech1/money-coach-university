@@ -1,0 +1,22 @@
+# Credentials — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Pytest
+.pytest_cache/
+.coverage
+
+# Output files (contain site data)
+output/
+
+# Editors
+.vscode/
+.idea/
+*.swp
